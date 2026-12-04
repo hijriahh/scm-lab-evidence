@@ -1,0 +1,3 @@
+Review vs Audit
+
+A code review checks the changes in a pull request before they are merged. In my Part 5 pull request, I reviewed the deployment documentation to make sure the information about staging and production environments was correct. A formal configuration audit is more detailed: a Functional Configuration Audit (FCA) checks whether the system meets its functional requirements, while a Physical Configuration Audit (PCA) checks whether the actual system matches its approved documentation and configuration.
